@@ -1,6 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Sonsie+One&display=swap");
 @import "tailwindcss";
 
 @theme {
   --color-maroon: hsl(11, 69%, 43%);
   --color-lightgray: hsl(0, 0%, 97%);
+  --color-lightgray2: hsl(0, 0%, 93%);
+  --color-kindayellow: hsl(33, 100%, 71%);
+  --font-sonsieone: "Sonsie One", system-ui;
+  --breakpoint-ipad: 834px;
+  --breakpoint-desktop: 1280px;
 }

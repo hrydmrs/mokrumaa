@@ -1,9 +1,10 @@
-import Image from "next/image";
 import { NavBar } from "./navbar";
-import HeroSection from "./components/section/hero-section";
-import FeaturedSection from "./components/section/featured-section";
-import BlogSection from "./components/section/blog-section";
-import TestimonialSection from "./components/section/testimonial-section";
+import HeroSection from "./section/hero-section";
+import FeaturedSection from "./section/featured-section";
+import BlogSection from "./section/blog-section";
+import TestimonialSection from "./section/testimonial-section";
+import GiftSection from "./section/gift-section";
+import FooterSection from "./section/footer";
 
 export default function Home() {
   return (
@@ -11,8 +12,10 @@ export default function Home() {
       <NavBar />
       <HeroSection />
       <FeaturedSection />
-      <BlogSection />
+      <GiftSection />
       <TestimonialSection />
+      <BlogSection />
+      <FooterSection />
     </main>
   );
 }
